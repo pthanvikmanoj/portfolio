@@ -19,8 +19,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const EMAIL = "pthanvikmanoj22@gmail.com";
-const PHONE = "9912704124";
+const EMAIL = "parsaboinathanvikmanoj24@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/thanvik-manoj-parsaboina";
 const GITHUB = "https://github.com/pthanvikmanoj";
 const PROFILE_PHOTO = "/thanvik_portrait.jpg";
