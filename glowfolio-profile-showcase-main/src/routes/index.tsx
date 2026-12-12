@@ -5,8 +5,6 @@ import { z } from "zod";
 import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
 
-
-
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -294,8 +292,6 @@ const contactSchema = z.object({
 
 function Contact() {
   const [sent, setSent] = useState(false);
- function Contact() {
-  const [sent, setSent] = useState(false);
   const send = useMutation({
     mutationFn: async (v: z.infer<typeof contactSchema> & { trap: string }) => {
       if (v.trap) return;
@@ -448,3 +444,4 @@ function ThemeToggle() {
       <span className={`absolute top-1 grid h-6 w-6 place-items-center rounded-full bg-gold-gradient text-xs text-primary-foreground shadow transition-all duration-500 ${dark ? "left-7" : "left-1"}`}>{dark ? "☾" : "☀"}</span>
     </button>
   );
+}
