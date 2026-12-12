@@ -127,10 +127,7 @@ function Index() {
           <div className="hidden gap-8 text-sm text-muted-foreground md:flex">
             {links.map(([h, l]) => <a key={h} href={h} className="relative transition-colors hover:text-foreground after:absolute after:-bottom-1 after:left-0 after:h-px after:w-0 after:bg-gold after:transition-all hover:after:w-full">{l}</a>)}
           </div>
-          <div className="flex items-center gap-3">
-            <ThemeToggle />
-            <a href="#contact" className="rounded-full bg-primary px-5 py-2 text-sm font-medium text-primary-foreground transition-transform hover:scale-105">Hire me</a>
-          </div>
+          
         </div>
       </nav>
 
