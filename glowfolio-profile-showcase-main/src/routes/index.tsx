@@ -323,7 +323,7 @@ function Contact() {
           <p className="text-xs uppercase tracking-[0.3em] text-gold">04 — For recruiters</p>
           <h2 className="mt-6 font-serif text-6xl leading-none sm:text-7xl">Got a role?<br /><em className="text-gold-gradient pr-1">Let's talk.</em></h2>
           <div className="mt-12 space-y-4 text-sm">
-            {[[`mailto:${EMAIL}`, "Email", EMAIL], [`tel:+91${PHONE}`, "Phone", `+91 ${PHONE}`], [LINKEDIN, "LinkedIn", "thanvik-manoj-parsaboina"], [GITHUB, "GitHub", "pthanvikmanoj"]].map(([h, l, v]) => (
+            {[[`mailto:${EMAIL}`, "Email", EMAIL], [LINKEDIN, "LinkedIn", "thanvik-manoj-parsaboina"], [GITHUB, "GitHub", "pthanvikmanoj"]].map(([h, l, v]) => (
               <a key={l} href={h} target={h?.startsWith("http") ? "_blank" : undefined} rel="noreferrer" className="group grid grid-cols-[6rem_minmax(0,1fr)] items-center border-b border-border pb-4 transition-colors hover:text-gold">
                 <span className="text-xs uppercase tracking-widest text-muted-foreground">{l}</span>
                 <span className="truncate">{v} <span className="inline-block opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100">→</span></span>
