@@ -448,4 +448,3 @@ function ThemeToggle() {
       <span className={`absolute top-1 grid h-6 w-6 place-items-center rounded-full bg-gold-gradient text-xs text-primary-foreground shadow transition-all duration-500 ${dark ? "left-7" : "left-1"}`}>{dark ? "☾" : "☀"}</span>
     </button>
   );
-}
