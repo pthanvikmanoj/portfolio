@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowRight, ArrowDown, Pause, Play } from "lucide-react";
 import { LOCATION, NAME, PORTRAIT_URL, roles, SHORT_NAME } from "@/lib/portfolio-data";
 import { Dot } from "./Reveal";
+import { ThemeToggle } from "./ThemeToggle";
 
 const nav = [
   ["#top", "Home"],
@@ -22,11 +23,14 @@ export function Header() {
             </a>
           ))}
         </nav>
-        <div className="hidden shrink-0 items-center gap-3 rounded-xl border border-border px-4 py-2 text-sm md:flex">
-          <span className="text-muted-foreground">Local time</span>
-          <span data-clock="time" className="min-w-14 font-medium tabular-nums" />
-          <span className="h-1 w-1 rounded-full bg-muted-foreground" />
-          <span data-clock="date" className="text-muted-foreground" />
+        <div className="flex shrink-0 items-center gap-3">
+          <div className="hidden items-center gap-3 rounded-xl border border-border px-4 py-2 text-sm md:flex">
+            <span className="text-muted-foreground">Local time</span>
+            <span data-clock="time" className="min-w-14 font-medium tabular-nums" />
+            <span className="h-1 w-1 rounded-full bg-muted-foreground" />
+            <span data-clock="date" className="text-muted-foreground" />
+          </div>
+          <ThemeToggle />
         </div>
       </div>
     </header>

@@ -271,3 +271,43 @@
   .door-leaf { transition: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* ---------- Dark theme ---------- */
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.2 0.005 60);
+  --foreground: oklch(0.93 0.008 70);
+  --card: oklch(0.245 0.006 60);
+  --card-foreground: oklch(0.93 0.008 70);
+  --popover: oklch(0.245 0.006 60);
+  --popover-foreground: oklch(0.93 0.008 70);
+  --primary: oklch(0.93 0.008 70);
+  --primary-foreground: oklch(0.21 0.004 20);
+  --secondary: oklch(0.29 0.007 60);
+  --secondary-foreground: oklch(0.93 0.008 70);
+  --muted: oklch(0.29 0.007 60);
+  --muted-foreground: oklch(0.72 0.01 70);
+  --accent: oklch(0.29 0.007 60);
+  --accent-foreground: oklch(0.93 0.008 70);
+  --border: oklch(0.93 0.008 70 / 14%);
+  --input: oklch(0.93 0.008 70 / 20%);
+  --ring: oklch(0.93 0.008 70);
+  --ink: oklch(0.135 0.004 20);
+  --wall: oklch(0.235 0.006 60);
+  --paper: oklch(0.275 0.007 60);
+  --glow-peach: oklch(0.55 0.1 50 / 55%);
+  --glow-blue: oklch(0.5 0.07 265 / 60%);
+}
+.dark ::selection { background: var(--ink-foreground); color: var(--ink); }
+.dark .wall {
+  background:
+    radial-gradient(18rem 14rem at 50% 30%, oklch(1 0 0 / 6%), transparent 70%),
+    linear-gradient(180deg, var(--wall), oklch(0.2 0.005 60) 60%, var(--wall));
+}
+.dark .skirting { background: linear-gradient(180deg, oklch(0.3 0.005 60), oklch(0.22 0.005 60)); box-shadow: 0 -1px 0 oklch(1 0 0 / 8%), 0 8px 18px -8px oklch(0 0 0 / 50%); }
+.dark .pad { box-shadow: 0 3px 0 oklch(0.25 0.005 80), 0 6px 0 oklch(0.22 0.005 80), 0 9px 0 oklch(0.19 0.005 80), 14px 16px 0 2px var(--ink), 0 40px 60px -30px oklch(0 0 0 / 60%); }
+
+/* Smooth colour change when switching theme */
+html.theme-fade, html.theme-fade *, html.theme-fade *::before, html.theme-fade *::after {
+  transition: background-color 0.45s ease, color 0.45s ease, border-color 0.45s ease, box-shadow 0.45s ease !important;
+}
