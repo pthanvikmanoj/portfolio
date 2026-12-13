@@ -1,7 +1,7 @@
 export const NAME = "Parsaboina Thanvik Manoj";
-export const SHORT_NAME = "Thanvik";
-export const EMAIL = "pthanvikmanoj22@gmail.com";
-export const PHONE = "9912704124";
+export const SHORT_NAME = "Thanvik Manoj";
+export const EMAIL = "parsaboinathanvikmanoj24@gmail.com";
+export const PHONE = "-";
 export const LINKEDIN = "https://www.linkedin.com/in/thanvik-manoj-parsaboina";
 export const GITHUB = "https://github.com/pthanvikmanoj";
 export const LOCATION = "Jaggaram, Aswapuram";
