@@ -1,5 +1,3 @@
-import portrait from "@/assets/thanvik_portrait.jpg.asset.json";
-
 export const NAME = "Parsaboina Thanvik Manoj";
 export const SHORT_NAME = "Thanvik";
 export const EMAIL = "pthanvikmanoj22@gmail.com";
@@ -7,7 +5,7 @@ export const PHONE = "9912704124";
 export const LINKEDIN = "https://www.linkedin.com/in/thanvik-manoj-parsaboina";
 export const GITHUB = "https://github.com/pthanvikmanoj";
 export const LOCATION = "Jaggaram, Aswapuram";
-export const PORTRAIT_URL = portrait.url;
+export const PORTRAIT_URL = "/thanvik_portrait.jpg";
 export const CERTIFICATE_URL =
   "https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd0997971797";
 

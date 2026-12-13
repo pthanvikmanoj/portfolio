@@ -1,10 +1,8 @@
 import { useState, type FormEvent } from "react";
 import { useMutation } from "@tanstack/react-query";
-import { useServerFn } from "@tanstack/react-start";
 import { ArrowRight, ArrowUp } from "lucide-react";
 import { toast } from "sonner";
 import { z } from "zod";
-import { sendContactMessage } from "@/lib/contact.functions";
 import { doors, EMAIL, GITHUB, LINKEDIN, LOCATION, NAME, PHONE } from "@/lib/portfolio-data";
 
 const schema = z.object({
@@ -20,11 +18,23 @@ const label = "block text-xs text-ink-muted";
 
 export function Contact({ onOpenDoor }: { onOpenDoor: (id: string) => void }) {
   const [sent, setSent] = useState(false);
-  const sendFn = useServerFn(sendContactMessage);
   const send = useMutation({
     mutationFn: async (v: z.infer<typeof schema> & { trap: string }) => {
-      const r = await sendFn({ data: v });
-      if (!r.ok) throw new Error("failed");
+      if (v.trap) return;
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: "5df6ac35-7cb0-428a-8fe4-69d2e7854f3f",
+          subject: "New recruiter message from your portfolio",
+          name: v.name,
+          email: v.email,
+          company: v.company,
+          message: v.message,
+        }),
+      });
+      const data = await res.json();
+      if (!data.success) throw new Error("failed");
     },
     onSuccess: () => setSent(true),
     onError: () => toast.error("Couldn't send right now — please email me directly."),
