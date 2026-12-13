@@ -29,6 +29,6 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
-- Portfolio is a single page in src/routes/index.tsx; contact and feedback forms write to Lovable Cloud tables `contact_messages` and `feedback` (public insert, feedback public read). Why: imported from the user's original site.
-- Scroll animations use the `.reveal` class + IntersectionObserver, all disabled under prefers-reduced-motion. Why: no animation library needed.
-- Contact form submits via `src/lib/contact.functions.ts` server function (insert + notifyOwner email). Why: owner email needs the server-side API key.
+- Portfolio is one page (`src/routes/index.tsx`) composed from `src/components/portfolio/*`; all copy lives in `src/lib/portfolio-data.ts`. Why: content changes stay in one file.
+- Doors, loader, flip pad and timeline visuals are plain CSS classes in `src/styles.css` using colour tokens; no animation library. Why: they are drawn, not images, and all motion is switched off under prefers-reduced-motion.
+- Contact form submits through `src/lib/contact.functions.ts` (stores a `contact_messages` row with the admin client, then `notifyOwner`); reviews read and insert `feedback` straight from the browser under RLS. Why: owner email needs the server-side key; reviews are public.

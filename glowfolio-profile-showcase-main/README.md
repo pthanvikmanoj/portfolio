@@ -1,12 +1,12 @@
-# Glowfolio Profile Showcase
+# Thanvik Code And Craft
 
-the given zip file is the my website portfolio so modify it like a asthetic proffesional website and fonts and colours with light and dark toggle button and make it 10000000000000000000000% proffesional like animated website and add my pic like profile picture or any background like.
+https://therishithakor.com/home   generate a porfolio website with the given zip file with the refernce link of the portfolio should make same exact of oit
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/6ce9bbc3-3223-4052-a47d-a9157d2d086b).
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/75932440-a0c3-4fd7-8e62-3085a84ea13c).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
 - **Stay in sync**: every change made in Lovable is committed straight to this repository.

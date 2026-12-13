@@ -22,7 +22,7 @@ export const sendContactMessage = createServerFn({ method: "POST" })
       console.error("contact insert failed", error.message);
       return { ok: false };
     }
-    if (trap) return { ok: true };
+    if (trap) return { ok: true }; // a bot: stored, not emailed
     const { notifyOwner } = await import("@lovable.dev/email-js");
     await notifyOwner(
       {

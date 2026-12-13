@@ -1,0 +1,11 @@
+[
+  {"capability":"code: single-page portfolio","source":"src/routes/index.tsx","outcome":"rebuilt in the reference site's style","status":"migrated","next_action":"verify in browser"},
+  {"capability":"schema: contact_messages, feedback","source":"drizzle/migrations","outcome":"recreated in Lovable Cloud","status":"migrated","next_action":"none"},
+  {"capability":"records: contact messages and reviews","source":"old project's database","outcome":"not in the zip","status":"pending","next_action":"user exports CSV of both tables, or skips"},
+  {"capability":"auth identities","source":"none in source","outcome":"no sign-in in the app","status":"not applicable","next_action":"none"},
+  {"capability":"contact form + owner email","source":"src/lib/contact.functions.ts","outcome":"kept: stored row + notifyOwner","status":"migrated","next_action":"verify with one test submission"},
+  {"capability":"public reviews","source":"feedback table, browser insert/read","outcome":"kept","status":"migrated","next_action":"verify"},
+  {"capability":"uploaded files: portrait","source":"asset pointer of old project (404 here)","outcome":"user re-uploaded the photo","status":"migrated","next_action":"none"},
+  {"capability":"uploaded files: silk backdrop","source":"asset pointer of old project (404 here)","outcome":"not used in the new design","status":"dropped","next_action":"none"},
+  {"capability":"dark/light toggle","source":"index.tsx ThemeToggle","outcome":"dropped: reference design is light only","status":"dropped","next_action":"tell user"}
+]
