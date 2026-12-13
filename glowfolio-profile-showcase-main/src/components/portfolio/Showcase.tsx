@@ -232,7 +232,7 @@ function Room({ overlay, index, onClose }: { overlay: Overlay; index: number; on
     >
       <span className="stg-mesh" aria-hidden="true"><i /><i /><i /></span>
       <span className="stg-bignum" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-      <div className="relative z-10 mx-auto flex min-h-full max-w-6xl flex-col px-6 py-8 sm:px-10">
+      <div className="relative z-10 mx-auto flex min-h-full max-w-6xl flex-col px-6 pb-8 pt-16 sm:px-10 sm:pt-20">
         <div className="stg-in flex items-center justify-between" style={d()}>
           <span className="rounded-full border border-ink-foreground/30 px-4 py-1.5 font-mono text-xs uppercase tracking-[0.18em]">
             {door.plaque.join(" ")}
