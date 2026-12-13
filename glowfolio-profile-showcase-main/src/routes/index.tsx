@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Contact } from "@/components/portfolio/Contact";
-import { Doors } from "@/components/portfolio/Doors";
+import { Showcase } from "@/components/portfolio/Showcase";
 import { Header, Hero } from "@/components/portfolio/Hero";
 import { Loader } from "@/components/portfolio/Loader";
 import { useClock } from "@/components/portfolio/Reveal";
@@ -35,7 +35,7 @@ function Index() {
       <Header />
       <main>
         <Hero onOpenSkills={() => setRoomId("skills")} />
-        <Doors roomId={roomId} setRoomId={setRoomId} />
+        <Showcase roomId={roomId} setRoomId={setRoomId} />
         <Story />
         <Reviews />
       </main>
