@@ -8,7 +8,7 @@ import { useClock } from "@/components/portfolio/Reveal";
 import { Reviews } from "@/components/portfolio/Reviews";
 import { Story } from "@/components/portfolio/Story";
 
-const title = "Thanvik Manoj — Java Backend Developer";
+const title = "P.Thanvik Manoj — Java Backend Developer";
 const description =
   "Java, Spring Boot & MySQL backend developer. Open to internships and entry-level roles.";
 
