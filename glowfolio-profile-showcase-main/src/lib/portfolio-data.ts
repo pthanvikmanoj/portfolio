@@ -76,9 +76,9 @@ export const doors: Door[] = [
     ],
   },
   {
-    id:"Personal Portfolio",
-    plaque:["Personal Portfolio"],
-    color:"var(--door-violet--)",
+    id:"personal-portfolio",
+    plaque:["Personal", "Portfolio"],
+    color:"var(--door-violet)",
     lightText:true,
     kicker:"Portfolio-2026-November",
     title:"Personal Portfolio",
@@ -122,8 +122,7 @@ export const story = [
     when: "2024 — 2028",
     title: "B.Tech",
     where: "Abdul Kalam Institute of Technological & Science, Kothagudem",
-    star: ["Affiliated to Jawahalal Nehru Technological University Hyderabad (JNTUH)."],
-    points:[ "Currently pursuing."],
+    points: ["Affiliated to Jawaharlal Nehru Technological University Hyderabad (JNTUH).", "Currently pursuing."],
   },
   {
     year: "2024",
@@ -137,13 +136,13 @@ export const story = [
     when: "2022 — 2024",
     title: "Intermediate (12th)",
     where: "KLR Junior College, Palvancha",
-    star:"Telangana State Board of Intermediate Education {TSBIE}.",
+    points: ["Telangana State Board of Intermediate Education (TSBIE)."],
   },
   {
     year: "2012",
     when: "2012 — 2022",
     title: "Matriculation (10th)",
     where: "Atomic Energy Central School, Manuguru",
-    star: ["Central Board of Secondary Eduacation {CBSE board}."],
+    points: ["Central Board of Secondary Education (CBSE)."],
   },
 ] as const;
