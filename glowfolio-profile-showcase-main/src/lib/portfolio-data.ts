@@ -12,8 +12,8 @@ export const CERTIFICATE_URL =
 export const roles = [
   "Java Backend Developer",
   "Spring Boot Engineer",
-  "Team Leader",
-  "Problem Solver",
+  "AI Explorer",
+  "Overthinker",
 ] as const;
 
 export const loaderPills = [
@@ -76,6 +76,23 @@ export const doors: Door[] = [
     ],
   },
   {
+    id:"Personal Portfolio",
+    plaque:["Personal Portfolio"],
+    color:"var(--door-violet--)",
+    lightText:true,
+    kicker:"Portfolio-2026-November",
+    title:"Personal Portfolio",
+    body:"A personal portfolio website to showcase my skills, projects, and achievements.",
+    chips:["HTML","CSS","JavaScript","TypeScript","React"],
+    facts:[
+      {label:"Frontend Framework",value:"React"},
+      {label:"Styling",value:"CSS Modules"},
+      {label:"Hosting",value:"Vercel"},
+    ],
+    link:{href:"https://portfolio.pthanvikmanoj.workers.dev/#top",label:"View Portfolio"},
+    
+  },
+  {
     id: "awards",
     plaque: ["Awards", "& Certs"],
     color: "var(--door-rust)",
@@ -105,7 +122,8 @@ export const story = [
     when: "2024 — 2028",
     title: "B.Tech",
     where: "Abdul Kalam Institute of Technological & Science, Kothagudem",
-    points: ["Affiliated to JNTUH.", "Currently pursuing."],
+    star: ["Affiliated to Jawahalal Nehru Technological University Hyderabad (JNTUH)."],
+    points:[ "Currently pursuing."],
   },
   {
     year: "2024",
@@ -119,13 +137,13 @@ export const story = [
     when: "2022 — 2024",
     title: "Intermediate (12th)",
     where: "KLR Junior College, Palvancha",
-    points: ["TSBIE board.", "Score: 59.9."],
+    star:"Telangana State Board of Intermediate Education {TSBIE}.",
   },
   {
     year: "2012",
     when: "2012 — 2022",
     title: "Matriculation (10th)",
     where: "Atomic Energy Central School, Manuguru",
-    points: ["CBSE board.", "Grade: B."],
+    star: ["Central Board of Secondary Eduacation {CBSE board}."],
   },
 ] as const;
