@@ -82,12 +82,13 @@ export const doors: Door[] = [
     lightText:true,
     kicker:"Portfolio-2026-November",
     title:"Personal Portfolio",
-    body:"A personal portfolio website to showcase my skills, projects, and achievements.",
+    body:"A personal portfolio website to showcase my skills, projects, and achievements.These portfolio is Developed using the Tool.",
     chips:["HTML","CSS","JavaScript","TypeScript","React"],
     facts:[
       {label:"Frontend Framework",value:"React"},
       {label:"Styling",value:"CSS Modules"},
       {label:"Hosting",value:"Vercel"},
+      {label:"Tools Used",value:"Lovable,Claude,GitHub,Git,CloudFlare,VSCode"}
     ],
     link:{href:"https://portfolio.pthanvikmanoj.workers.dev/#top",label:"View Portfolio"},
     
