@@ -82,7 +82,7 @@ export const doors: Door[] = [
     lightText:true,
     kicker:"Portfolio-2026-November",
     title:"Personal Portfolio",
-    body:"A personal portfolio website to showcase my skills, projects, and achievements.These portfolio is Developed using the Tool.",
+    body:"A personal portfolio website to showcase my skills, projects, and achievements.These portfolio is Developed using the AI Tools.",
     chips:["HTML","CSS","JavaScript","TypeScript","React"],
     facts:[
       {label:"Frontend Framework",value:"React"},
